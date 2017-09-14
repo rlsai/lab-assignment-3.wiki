@@ -4,13 +4,13 @@ My login page let users to login using facebook login and it will be redirected 
 
 ![](https://github.com/rlsai/lab-assignment-3/blob/master/document/screenshots/login.PNG)
 
-![](lab-assignment-3/document/screenshots/login 2.png)
+![login](https://github.com/rlsai/lab-assignment-3/blob/master/document/screenshots/login%202.png)
 
 
 After facebook login it will be redirected to home page and you can enter any keyword to get trending videos and also the key word is translated into russian language and for the same the screenshots are shown below
 
 
-![home page](lab-assignment-3/document/screenshots/home.PNG)
+![home](https://github.com/rlsai/lab-assignment-3/blob/master/document/screenshots/home.PNG)
 
-![Home page after search](lab-assignment-3/document/screenshots/home 2.PNG)
+![home page](https://github.com/rlsai/lab-assignment-3/blob/master/document/screenshots/home%202.PNG)
 
